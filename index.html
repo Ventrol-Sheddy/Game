@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Portal - Login</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <!-- LOGIN PAGE -->
+    <div id="login-container" class="login-wrapper">
+        <div class="login-left">
+            <h2>Sign In</h2>
+            <p>Please enter your details to access the portal.</p>
+            <form id="login-form">
+                <div class="input-group">
+                    <label for="username">Username</label>
+                    <input type="text" id="username" required placeholder="Enter username">
+                </div>
+                <div class="input-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" required placeholder="Enter password">
+                </div>
+                <button type="submit" class="btn-login">Login</button>
+            </form>
+        </div>
+        <div class="login-right">
+            <h1>Welcome Back!</h1>
+            <p>Access school records, student leadership, attendance, and live Grade 9 project updates.</p>
+        </div>
+    </div>
+
+    <!-- SCHOOL WEBSITE DASHBOARD (Hidden Initially) -->
+    <div id="dashboard-container" class="dashboard-wrapper hidden">
+        <header class="dash-header">
+            <h2>Greenwood High School Portal</h2>
+            <button id="logout-btn" class="btn-logout">Logout</button>
+        </header>
+
+        <main class="dash-main">
+            <!-- About the School & Photos -->
+            <section class="card">
+                <h3>About Our School</h3>
+                <p>Greenwood High is dedicated to academic excellence and nurturing young leaders.</p>
+                <div class="photo-grid">
+                    <div><img src="https://unsplash.com" alt="School Building"><span>Main Campus</span></div>
+                    <div><img src="https://unsplash.com" alt="Classroom"><span>Modern Classrooms</span></div>
+                </div>
+            </section>
+
+            <!-- Learners, Teachers & Attendance -->
+            <div class="grid-2">
+                <section class="card">
+                    <h3>Learners & Teachers</h3>
+                    <p><strong>Total Teachers:</strong> 45 | <strong>Total Learners:</strong> 620</p>
+                    <ul class="mini-list">
+                      <li>Top Learners: Alice Akinyi, Brian Otieno, Collins Juma</li>
+                      <li>Lead Teachers: Mr. Ouma (Math), Madam Chepkorir (Science)</li>
+                    </ul>
+                </section>
+                <section class="card">
+                    <h3>Learners Attendance Today</h3>
+                    <p>Present: <strong>598</strong> | Absent: <strong>22</strong></p>
+                    <progress value="598" max="620" style="width:100%; height:20px;"></progress>
+                </section>
+            </div>
+
+            <!-- Transfer Board -->
+            <section class="card">
+                <h3>Board of Learners Transfered</h3>
+                <table class="data-table">
+                    <tr><th>Name</th><th>Grade</th><th>Destination / Origin</th><th>Status</th></tr>
+                    <tr><td>David Mwangi</td><td>Grade 8</td><td>Transferred to Nairobi Primary</td><td>Completed</td></tr>
+                    <tr><td>Mercy Achieng</td><td>Grade 7</td><td>Incoming from Lakeview Junior</td><td>Admitted</td></tr>
+                </table>
+            </section>
+
+            <!-- Grade 9 School Addition Tracker -->
+            <section class="card highlight-card">
+                <h3>Grade 9 School Outreach Counter</h3>
+                <p>Add schools and learners visited/added by Grade 9 students.</p>
+                <form id="grade9-form" class="inline-form">
+                    <input type="text" id="school-name" placeholder="School Added Name" required>
+                    <input type="number" id="learner-count" placeholder="Learners Count" required min="1">
+                    <button type="submit" class="btn-add">Add Record</button>
+                </form>
+                <div class="counter-display">
+                    <span>Schools Added: <strong id="total-schools">0</strong></span>
+                    <span>Total Learners Reached: <strong id="total-learners">0</strong></span>
+                </div>
+            </section>
+
+            <!-- School Student Leadership Cabinet -->
+            <section class="card">
+                <h3>Student Leadership Cabinet</h3>
+                <div class="cabinet-grid">
+                    <div class="cab-card"><img src="https://unsplash.com"><h4>Sarah Wanjiku</h4><p>School President</p></div>
+                    <div class="cab-card"><img src="https://unsplash.com"><h4>James Odhiambo</h4><p>Senator</p></div>
+                    <div class="cab-card"><img src="https://unsplash.com"><h4>Amina Yusuf</h4><p>Governor</p></div>
+                    <div class="cab-card"><img src="https://unsplash.com"><h4>Kevin Kiprop</h4><p>Deputy President</p></div>
+                    <div class="cab-card"><img src="https://unsplash.com"><h4>Grace Muthoni</h4><p>Cabinet Secretary</p></div>
+                    <div class="cab-card"><img src="https://unsplash.com"><h4>Brian Makau</h4><p>Health & Sanitation</p></div>
+                    <div class="cab-card"><img src="https://unsplash.com"><h4>Faith Naliaka</h4><p>Bell Ringer</p></div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
